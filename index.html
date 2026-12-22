@@ -13,6 +13,12 @@
   <title>Barath M — Java & Full Stack Developer</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2715%27 fill=%27%23121b2c%27/%3E%3Ctext x=%2712%27 y=%2747%27 fill=%27%23e6f0ff%27 font-family=%27Arial%27 font-size=%2745%27 font-weight=%27bold%27%3EB%3C/text%3E%3Ccircle cx=%2751%27 cy=%2747%27 r=%275%27 fill=%27%238dffcf%27/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* Keep navigation and the scroll progress visible without introducing a horizontal scroll container. */
+    body { overflow-x: clip; padding-top: 76px; }
+    .header { position: fixed; inset: 0 0 auto; }
+    @media (max-width: 780px) { body { padding-top: 66px; } }
+  </style>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -84,7 +90,7 @@
             <div class="flow-wire wire-two" aria-hidden="true"><span></span><i>⇄</i></div>
             <button class="flow-node" data-layer="database" aria-pressed="false"><span class="node-icon db-symbol">◉</span><strong>Database</strong><small>SQL · JPA</small></button>
           </div>
-          <div class="layer-detail"><div><span class="mono accent" id="layer-label">FRONTEND / USER INTERFACE</span><h4 id="layer-title">Responsive by design.</h4><p id="layer-description">React components, accessible interactions and API-driven interfaces.</p></div><div class="layer-icon" id="layer-icon" aria-hidden="true">✳</div></div>
+          <div class="layer-detail" aria-live="polite"><div><span class="mono accent" id="layer-label">FRONTEND / USER INTERFACE</span><h4 id="layer-title">Responsive by design.</h4><p id="layer-description">React components, accessible interactions and API-driven interfaces.</p></div><div class="layer-icon" id="layer-icon" aria-hidden="true">✳</div></div>
         </article>
         <div class="about-aside">
           <article class="bento bento-stat reveal" data-glow><div class="small-label"><span class="icon-square">✦</span><span class="mono muted">EDUCATION</span></div><h3>B.Tech<br>Information Technology</h3><p>Alpha College of Engineering</p><small>Graduated April 2026 · Chennai</small></article>
