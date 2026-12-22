@@ -24,19 +24,24 @@
         <a href="#about">About</a><a href="#projects">Work</a><a href="#skills">Stack</a><a href="#experience">Journey</a>
       </nav>
       <div class="nav-actions">
+        <button class="motion-toggle" id="motion-toggle" title="Pause animations" aria-label="Pause animations" aria-pressed="false"><span aria-hidden="true">Ⅱ</span><span class="motion-label">Motion</span></button>
         <button class="theme-toggle" id="theme-toggle" title="Switch color theme" aria-label="Switch to light theme"><span aria-hidden="true">☼</span></button>
         <a class="button button-small nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
         <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
       </div>
     </div>
+    <div class="page-progress" aria-hidden="true"><span id="page-progress"></span></div>
   </header>
 
   <main id="main">
     <section class="hero shell" id="home">
+      <canvas id="motion-canvas" aria-hidden="true"></canvas><div class="hero-aura" aria-hidden="true"></div><div class="hero-coordinates" aria-hidden="true"><span>+ </span><span>+</span></div>
       <div class="hero-copy">
         <div class="availability"><span class="status-dot"></span> Open to developer opportunities <span class="availability-divider"></span> Chennai, India</div>
-        <p class="intro">Hello, I'm <strong>Barath M.</strong></p>
-        <h1>Java developer.<br><span class="gradient-text">Full-stack</span><br><span class="outline-text">builder.</span></h1>
+        <p class="intro"><span class="intro-slash">/</span> Hello, I'm <strong>Barath M.</strong></p>
+        <div class="role-line"><span>Java Developer</span><i></i><span>Full Stack Developer</span></div>
+        <h1 class="kinetic-title"><span class="title-mask"><span>Beyond the</span></span><span class="title-mask"><span class="gradient-text title-gradient">interface.</span></span></h1>
+        <p class="active-coding"><span class="mono">I BUILD</span><span class="word-rotator" aria-hidden="true"><span class="word-roll"><span>Java APIs</span><span>React experiences</span><span>Full-stack apps</span><span>Java APIs</span></span></span><span class="visually-hidden">Java APIs, React experiences and full-stack apps</span><span class="typing-caret" aria-hidden="true"></span></p>
         <p class="hero-description">I turn ideas into complete web applications — from responsive React interfaces to robust Java and Spring Boot services.</p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
@@ -44,71 +49,94 @@
         </div>
         <div class="social-row"><a href="https://github.com/barath1324m" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><span class="social-divider"></span><a href="https://linkedin.com/in/barath01" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a><span class="social-divider"></span><a href="mailto:barath1324m@gmail.com">Email <span>↗</span></a></div>
       </div>
-      <div class="hero-visual" aria-label="Barath M developer profile">
+      <div class="hero-visual" aria-label="Barath M developer profile" data-tilt>
         <div class="visual-top"><span class="mono"><span class="live-dot"></span> DEVELOPER_PROFILE</span><span class="mono visual-coord">JAVA · REACT</span></div>
         <div class="portrait-scene">
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"><i></i><i></i><i></i></div><div class="radar-sweep" aria-hidden="true"></div>
           <div class="portrait-frame"><img src="assets/profile.png" alt="Portrait of Barath M" width="1254" height="1254" fetchpriority="high"></div>
           <span class="float-chip float-java"><span class="chip-symbol java-symbol">J</span> Java</span>
           <span class="float-chip float-spring"><span class="chip-symbol spring-symbol">S</span> Spring Boot</span>
           <span class="float-chip float-react"><span class="chip-symbol react-symbol">✳</span> React</span>
         </div>
-        <div class="profile-caption"><div><span class="mono muted">B.TECH IT GRADUATE · 2026</span><h2>Barath M<span class="accent">.</span></h2></div><div class="profile-id"><span class="mono">8.2 / 10</span><small>CGPA</small></div></div>
+        <div class="profile-caption"><div><span class="mono muted">B.TECH IT GRADUATE · 2026</span><h2>Barath M<span class="accent">.</span></h2></div><div class="profile-id"><span class="mono">JAVA / JS</span><small>FULL STACK</small></div></div>
         <div class="code-panel" aria-label="Java code sample">
           <div class="code-heading"><div class="window-dots"><i></i><i></i><i></i></div><span>Developer.java</span><span class="mono code-lang">JAVA</span></div>
           <div class="code-body"><div><span class="line-no">01</span><span class="code-purple">public class</span> <span class="code-blue">Developer</span> {</div><div><span class="line-no">02</span>&nbsp; String focus = <span class="code-green">"Full Stack"</span>;</div><div><span class="line-no">03</span>&nbsp; String build() { <span class="code-purple">return</span> focus; }</div><div><span class="line-no">04</span>}</div></div>
         </div>
       </div>
-      <div class="hero-end"><span><span class="scroll-line"></span> Scroll to discover</span><span class="mono muted">DESIGN · CODE · DEPLOY</span></div>
+      <div class="hero-end"><a class="scroll-cue" href="#about"><span class="scroll-mouse"><i></i></span> Scroll to explore</a><span class="mono muted">DESIGN · CODE · DEPLOY</span><a class="hero-next" href="#projects">Selected work <span>↘</span></a></div>
     </section>
 
     <section class="tech-strip" aria-label="Core technologies">
-      <div class="shell strip-inner"><span class="mono strip-label">MY CORE STACK</span><span class="strip-item"><b class="java-symbol">J</b> Java</span><span class="strip-item"><b class="spring-symbol">S</b> Spring Boot</span><span class="strip-item"><b class="react-symbol">✳</b> React</span><span class="strip-item"><b class="db-symbol">◉</b> MySQL</span><span class="strip-item"><b class="pg-symbol">◈</b> PostgreSQL</span><span class="strip-item"><b class="git-symbol">⌘</b> Git</span></div>
+      <div class="strip-shell shell"><span class="mono strip-label">CORE STACK <i></i></span><div class="marquee"><div class="marquee-track"><div class="marquee-group"><span class="strip-item"><b class="java-symbol">J</b> Java</span><span class="strip-item"><b class="spring-symbol">S</b> Spring Boot</span><span class="strip-item"><b class="react-symbol">✳</b> React</span><span class="strip-item"><b class="db-symbol">◉</b> MySQL</span><span class="strip-item"><b class="pg-symbol">◈</b> PostgreSQL</span><span class="strip-item"><b class="git-symbol">⌘</b> Git</span><span class="strip-item"><b class="ai-symbol">✶</b> WebSocket</span><span class="strip-item"><b class="react-symbol">◇</b> Docker</span></div><div class="marquee-group" aria-hidden="true"><span class="strip-item"><b class="java-symbol">J</b> Java</span><span class="strip-item"><b class="spring-symbol">S</b> Spring Boot</span><span class="strip-item"><b class="react-symbol">✳</b> React</span><span class="strip-item"><b class="db-symbol">◉</b> MySQL</span><span class="strip-item"><b class="pg-symbol">◈</b> PostgreSQL</span><span class="strip-item"><b class="git-symbol">⌘</b> Git</span><span class="strip-item"><b class="ai-symbol">✶</b> WebSocket</span><span class="strip-item"><b class="react-symbol">◇</b> Docker</span></div></div></div></div>
     </section>
 
     <section class="section shell" id="about">
       <div class="section-top reveal"><div class="eyebrow"><span></span> About me</div><h2>Good design.<br><span class="gradient-text">Better engineering.</span></h2><p>I'm a B.Tech Information Technology graduate from Alpha College of Engineering, Chennai. My focus is building end-to-end solutions that feel intuitive on the outside and work reliably on the inside.</p></div>
-      <div class="about-grid">
-        <article class="bento bento-main reveal"><div class="bento-top"><span class="icon-square" aria-hidden="true">⌘</span><span class="mono muted">MY APPROACH</span></div><h3>From interface<br>to infrastructure.</h3><p>I enjoy solving problems across the stack: frontend components, REST APIs, authentication, relational databases and deployment.</p><div class="architecture" aria-label="Application architecture"><div><span>01</span> React UI</div><i>→</i><div><span>02</span> Spring API</div><i>→</i><div><span>03</span> SQL data</div></div></article>
-        <article class="bento bento-stat reveal"><span class="eyebrow small">Academic foundation</span><strong>8.2<span>/10</span></strong><p>B.Tech IT CGPA</p><div class="meter"><span></span></div><small>Graduated April 2026</small></article>
-        <article class="bento bento-stat bento-training reveal"><span class="icon-square lime" aria-hidden="true">↗</span><h3>Java Full Stack</h3><p>AI-powered development training at SLA Institute.</p><small>March – August 2026</small></article>
+      <div class="about-grid motion-about">
+        <article class="bento bento-main reveal architecture-card" data-glow>
+          <div class="bento-top"><span class="icon-square" aria-hidden="true">⌘</span><span class="mono muted">INTERACTIVE ARCHITECTURE</span></div>
+          <h3>Every layer.<br>One connected experience.</h3><p>Explore how I connect the frontend, services and data in a full-stack application.</p>
+          <div class="system-flow" role="group" aria-label="Explore application architecture">
+            <button class="flow-node active" data-layer="frontend" aria-pressed="true"><span class="node-icon react-symbol">✳</span><strong>Frontend</strong><small>React · Vite</small></button>
+            <div class="flow-wire" aria-hidden="true"><span></span><i>⇄</i></div>
+            <button class="flow-node" data-layer="backend" aria-pressed="false"><span class="node-icon spring-symbol">S</span><strong>Backend</strong><small>Java · Spring</small></button>
+            <div class="flow-wire wire-two" aria-hidden="true"><span></span><i>⇄</i></div>
+            <button class="flow-node" data-layer="database" aria-pressed="false"><span class="node-icon db-symbol">◉</span><strong>Database</strong><small>SQL · JPA</small></button>
+          </div>
+          <div class="layer-detail"><div><span class="mono accent" id="layer-label">FRONTEND / USER INTERFACE</span><h4 id="layer-title">Responsive by design.</h4><p id="layer-description">React components, accessible interactions and API-driven interfaces.</p></div><div class="layer-icon" id="layer-icon" aria-hidden="true">✳</div></div>
+        </article>
+        <div class="about-aside">
+          <article class="bento bento-stat reveal" data-glow><div class="small-label"><span class="icon-square">✦</span><span class="mono muted">EDUCATION</span></div><h3>B.Tech<br>Information Technology</h3><p>Alpha College of Engineering</p><small>Graduated April 2026 · Chennai</small></article>
+          <article class="bento bento-training reveal" data-glow><div class="small-label"><span class="icon-square lime">↗</span><span class="mono muted">PROFESSIONAL TRAINING</span></div><h3>Java Full Stack</h3><p>AI-powered development training at SLA Institute.</p><small>March – August 2026</small></article>
+        </div>
       </div>
     </section>
 
     <section class="section shell" id="projects">
-      <div class="section-top split reveal"><div><div class="eyebrow"><span></span> Selected work</div><h2>Things I've <span class="gradient-text">built.</span></h2></div><p>Practical projects that connect real user needs with frontend, backend and database engineering.</p></div>
+      <div class="section-top split reveal"><div><div class="eyebrow"><span></span> Selected work</div><h2>Work in <span class="gradient-text">motion.</span></h2></div><p>Explore my selected projects. Swipe or use the arrow controls to move through the showcase.</p></div>
       <div class="projects-toolbar"><div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="fullstack" aria-pressed="false">Full stack</button><button class="filter" data-filter="backend" aria-pressed="false">Backend</button><button class="filter" data-filter="frontend" aria-pressed="false">Frontend</button></div><a class="text-link" href="https://github.com/barath1324m?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories ↗</a></div>
-      <div class="projects-grid" id="project-grid">
-        <article class="project-card reveal" data-category="fullstack backend">
+      <div class="project-carousel reveal"><div class="projects-grid" id="project-grid" tabindex="0" aria-label="Project carousel. Use arrow keys to browse projects.">
+        <article class="project-card featured-project" data-category="fullstack backend frontend">
+          <div class="project-art krik-art" aria-hidden="true">
+            <div class="stadium-grid"></div><div class="art-label">SPORTS TECH · REAL-TIME</div><div class="featured-flag"><i></i> Featured project</div>
+            <div class="krik-window"><div class="krik-top"><span><b>K</b> KR I K BUZZ<span class="krik-live"> LIVE</span></span><span class="krik-nav">MATCH CENTRE</span></div>
+              <div class="krik-score"><span class="match-chip">T20 · DEMO REPLAY</span><div class="score-teams"><div><small>IND</small><strong>148<span>/4</span></strong></div><span class="score-vs">VS</span><div><small>AUS</small><strong>186<span>/6</span></strong></div></div><div class="match-progress"><span></span></div><div class="score-meta"><span>15.2 overs</span><span>Demo match · target 187</span></div></div>
+              <div class="score-bottom"><div class="over-panel"><small>RECENT DELIVERIES</small><div class="delivery-row"><b>1</b><b>4</b><b>•</b><b>6</b><b>1</b><b class="wicket">W</b></div></div><div class="live-wave"><small>WEBSOCKET FEED</small><div class="wave-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+            </div><div class="art-caption">Illustrative match replay</div>
+          </div>
+          <div class="project-body"><div class="project-kicker"><span class="tag-dot"></span> Full stack · Real-time sports</div><h3>Krikbuzz Live <span>↗</span></h3><p>A live cricket match centre with scorecards, match history, WebSocket-powered replays, fan chat, predictions, rankings and AI match questions.</p><div class="tags"><span>Java 21</span><span>Spring Boot</span><span>React</span><span>WebSocket</span><span>MySQL</span><span>AI</span></div><div class="project-links"><a href="https://krikbuzz-live-six.vercel.app/" target="_blank" rel="noopener noreferrer">Live website ↗</a><button class="details-button" data-project="krik">Project details <span>+</span></button></div></div>
+        </article>
+        <article class="project-card" data-category="fullstack backend">
           <div class="project-art medi-art" aria-hidden="true">
             <div class="art-noise"></div><div class="art-label">HEALTHCARE · FULL STACK</div>
             <div class="mock-window medi-window"><div class="mock-top"><span class="mock-brand"><b>✚</b> MediVault</span><span class="mock-user">BM</span></div><div class="mock-body"><aside><span class="selected">▦ Overview</span><span>＋ New visit</span><span>☷ History</span><span>⚙ Settings</span></aside><div class="mock-content"><small>YOUR HEALTH</small><h4>Medical dashboard</h4><div class="mock-stats"><div>Hospital visits<strong>12</strong></div><div>Prescriptions<strong>24</strong></div><div>Doctors<strong>5</strong></div></div><div class="mock-table"><div><b>Recent medical visits</b><span>View all ↗</span></div><p><i></i> General consultation <span>Completed</span></p><p><i></i> Health check-up <span>Completed</span></p><p><i></i> Follow-up visit <span>Completed</span></p></div></div></div></div><div class="art-caption">Illustrative project preview</div>
           </div>
           <div class="project-body"><div class="project-kicker"><span class="tag-dot"></span> Full stack application</div><h3>MediVault <span>↗</span></h3><p>A personal medical history tracker with secure authentication, patient record isolation, visit management and prescription tracking.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>React</span><span>MySQL</span><span>JWT</span></div><div class="project-links"><a href="https://github.com/barath1324m/MediVault" target="_blank" rel="noopener noreferrer">Source code ↗</a><button class="details-button" data-project="medi">Project details <span>+</span></button></div></div>
         </article>
-        <article class="project-card reveal" data-category="fullstack backend frontend">
+        <article class="project-card" data-category="fullstack backend frontend">
           <div class="project-art mk-art" aria-hidden="true"><div class="art-label">EDUCATION · FULL STACK</div><div class="mock-window mk-window"><div class="mock-top"><span class="mock-brand"><b>MK</b> TRAINING CENTER</span><span class="mock-nav">Courses &nbsp; About &nbsp; <b>Register</b></span></div><div class="mk-body"><div><small>LEARN · BUILD · GROW</small><h4>Build skills.<br>Shape your future.</h4><p>Practical learning for tomorrow's developers.</p><span class="mock-cta">Explore courses ↗</span></div><div class="mk-orb"><span>&lt;/&gt;</span><div></div></div></div><div class="mk-course"><span>01 &nbsp; Web development</span><span>02 &nbsp; Java full stack</span></div></div><div class="art-caption">Illustrative project preview</div></div>
           <div class="project-body"><div class="project-kicker"><span class="tag-dot"></span> Full stack application</div><h3>MK Training Center <span>↗</span></h3><p>A responsive institute website with a student registration flow, admin dashboard and Spring Boot REST API backed by PostgreSQL.</p><div class="tags"><span>JavaScript</span><span>Spring Boot</span><span>PostgreSQL</span><span>REST API</span></div><div class="project-links"><a href="https://mktrainingcenter.netlify.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/barath1324m/mk-training-center" target="_blank" rel="noopener noreferrer">Source ↗</a><button class="details-button" data-project="mk">Details <span>+</span></button></div></div>
         </article>
-        <article class="project-card reveal" data-category="backend">
-          <div class="project-art api-art" aria-hidden="true"><div class="art-label">STUDENT MANAGEMENT · REST API</div><div class="api-window"><div class="api-bar"><span class="api-status"></span> student-service <small>SPRING BOOT</small></div><div class="api-route"><b>GET</b><span>/api/students</span><small>200 OK</small></div><div class="api-json"><span>{</span><br>&nbsp;<em>"student"</em>: {<br>&nbsp;&nbsp;<em>"id"</em>: <b>1</b>,<br>&nbsp;&nbsp;<em>"name"</em>: <i>"Sample student"</i><br>&nbsp;}<br><span>}</span></div><div class="api-bottom">Controller <span>→</span> Repository <span>→</span> Database</div></div><div class="art-caption">Illustrative API preview</div></div>
-          <div class="project-body"><div class="project-kicker"><span class="tag-dot"></span> Backend development</div><h3>Student CRUD API <span>↗</span></h3><p>A Java Spring Boot student management backend with REST endpoints and persistence through a JPA repository.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>Spring Data JPA</span><span>REST API</span></div><div class="project-links"><a href="https://github.com/barath1324m/Crud_operation" target="_blank" rel="noopener noreferrer">Source code ↗</a><button class="details-button" data-project="crud">Project details <span>+</span></button></div></div>
-        </article>
-        <article class="project-card reveal" data-category="frontend">
+
+        <article class="project-card" data-category="frontend">
           <div class="project-art luxe-art" aria-hidden="true"><div class="art-label">E-COMMERCE · FRONTEND</div><div class="mock-window luxe-window"><div class="mock-top"><span class="luxe-logo">LuxeVibe.</span><span>Shop &nbsp; Collections &nbsp; Bag (0)</span></div><div class="luxe-body"><div><small>THE EVERYDAY EDIT</small><h4>Style in<br><em>every detail.</em></h4><span class="luxe-cta">Shop collection ↗</span></div><div class="luxe-product"><div class="product-card"><span class="product-shape bag-shape"></span><b>Everyday essentials</b></div><div class="product-card"><span class="product-shape shoe-shape"></span><b>Modern classics</b></div></div></div></div><div class="art-caption">Illustrative project preview</div></div>
           <div class="project-body"><div class="project-kicker"><span class="tag-dot"></span> Frontend development</div><h3>LuxeVibe <span>↗</span></h3><p>A responsive shopping experience with product discovery, filters, sorting, cart interactions and dedicated purchase flows.</p><div class="tags"><span>React</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://luxevibe1.netlify.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/barath1324m/ZakApps" target="_blank" rel="noopener noreferrer">Source ↗</a><button class="details-button" data-project="luxe">Details <span>+</span></button></div></div>
         </article>
+      </div>
+      <div class="carousel-footer"><div class="slide-count"><span id="slide-current">01</span><span class="slide-separator">/</span><span id="slide-total">04</span></div><div class="slide-dots" id="slide-dots" role="group" aria-label="Choose project"></div><div class="carousel-buttons"><button class="slide-control" id="slides-play" aria-label="Pause project slideshow" aria-pressed="true" title="Pause project slideshow">Ⅱ</button><button class="slide-control" id="slide-prev" aria-label="Previous project">←</button><button class="slide-control next-slide" id="slide-next" aria-label="Next project">→</button></div></div>
+      <div class="visually-hidden" id="slide-status" role="status" aria-live="polite"></div>
       </div>
     </section>
 
     <section class="section shell" id="skills">
       <div class="section-top split reveal"><div><div class="eyebrow"><span></span> Technical toolkit</div><h2>My <span class="gradient-text">tech stack.</span></h2></div><p>The languages, frameworks and tools I use to build, test and deploy real applications.</p></div>
       <div class="skill-grid">
-        <article class="skill-panel featured-skill reveal"><div class="skill-head"><span class="skill-icon java-symbol">J</span><span class="mono accent">CORE FOCUS</span></div><h3>Java & Backend</h3><p>Server-side development and application architecture.</p><div class="skill-tags"><span>Core Java</span><span>Spring Boot</span><span>Spring Security</span><span>REST APIs</span><span>JPA / Hibernate</span><span>JDBC</span><span>Microservices</span><span>JWT</span><span>OOP</span></div></article>
-        <article class="skill-panel reveal"><div class="skill-head"><span class="skill-icon react-symbol">✳</span></div><h3>Frontend</h3><p>Responsive, accessible user interfaces.</p><div class="skill-tags"><span>React.js</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Vite</span><span>Bootstrap</span><span>Tailwind CSS</span></div></article>
-        <article class="skill-panel reveal"><div class="skill-head"><span class="skill-icon db-symbol">◉</span></div><h3>Databases</h3><p>Structured data and persistence.</p><div class="skill-tags"><span>SQL</span><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Database design</span></div></article>
-        <article class="skill-panel reveal"><div class="skill-head"><span class="skill-icon pg-symbol">⌘</span></div><h3>Tools & Deployment</h3><p>Development workflows and shipping.</p><div class="skill-tags"><span>Git</span><span>GitHub</span><span>Maven</span><span>Postman</span><span>Docker</span><span>IntelliJ IDEA</span><span>VS Code</span><span>Netlify</span><span>Render</span><span>Vercel</span></div></article>
-        <article class="skill-panel ai-panel reveal"><div class="skill-head"><span class="skill-icon ai-symbol">✶</span></div><h3>AI & Emerging Tech</h3><p>Exploring intelligent applications and explainable ML.</p><div class="skill-tags"><span>Python</span><span>LLMs</span><span>RAG concepts</span><span>Agentic AI concepts</span><span>TensorFlow</span><span>TabNet</span><span>SHAP</span></div></article>
+        <article class="skill-panel featured-skill reveal" data-glow><div class="skill-head"><span class="skill-icon java-symbol">J</span><span class="mono accent">CORE FOCUS</span></div><h3>Java & Backend</h3><p>Server-side development and application architecture.</p><div class="skill-tags"><span>Core Java</span><span>Spring Boot</span><span>Spring Security</span><span>REST APIs</span><span>JPA / Hibernate</span><span>JDBC</span><span>Microservices</span><span>JWT</span><span>OOP</span></div></article>
+        <article class="skill-panel reveal" data-glow><div class="skill-head"><span class="skill-icon react-symbol">✳</span></div><h3>Frontend</h3><p>Responsive, accessible user interfaces.</p><div class="skill-tags"><span>React.js</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Vite</span><span>Bootstrap</span><span>Tailwind CSS</span></div></article>
+        <article class="skill-panel reveal" data-glow><div class="skill-head"><span class="skill-icon db-symbol">◉</span></div><h3>Databases</h3><p>Structured data and persistence.</p><div class="skill-tags"><span>SQL</span><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Database design</span></div></article>
+        <article class="skill-panel reveal" data-glow><div class="skill-head"><span class="skill-icon pg-symbol">⌘</span></div><h3>Tools & Deployment</h3><p>Development workflows and shipping.</p><div class="skill-tags"><span>Git</span><span>GitHub</span><span>Maven</span><span>Postman</span><span>Docker</span><span>IntelliJ IDEA</span><span>VS Code</span><span>Netlify</span><span>Render</span><span>Vercel</span></div></article>
+        <article class="skill-panel ai-panel reveal" data-glow><div class="skill-head"><span class="skill-icon ai-symbol">✶</span></div><h3>AI & Emerging Tech</h3><p>Exploring intelligent applications and explainable ML.</p><div class="skill-tags"><span>Python</span><span>LLMs</span><span>RAG concepts</span><span>Agentic AI concepts</span><span>TensorFlow</span><span>TabNet</span><span>SHAP</span></div></article>
       </div>
     </section>
 
@@ -116,9 +144,9 @@
       <div class="section-top split reveal"><div><div class="eyebrow"><span></span> My journey</div><h2>Always <span class="gradient-text">learning.</span></h2></div><p>A foundation in information technology, hands-on internship experience and focused Java full-stack training.</p></div>
       <div class="journey-grid">
         <div class="timeline reveal">
-          <article class="timeline-entry"><div class="timeline-node active-node"></div><span class="mono timeline-date">MAR 2026 — AUG 2026</span><h3>AI-Powered Java Full Stack Development</h3><p class="place">SLA Institute · Professional training</p><p>Built practical applications with Java, Spring Boot, React, REST APIs and relational databases, with experience in version control and deployment.</p></article>
-          <article class="timeline-entry"><div class="timeline-node"></div><span class="mono timeline-date">INTERNSHIP</span><h3>Full Stack Developer Intern</h3><p class="place">MK Trainings</p><p>Developed responsive frontend modules and backend APIs, integrated student registration functionality, and tested application features.</p></article>
-          <article class="timeline-entry"><div class="timeline-node"></div><span class="mono timeline-date">NOV 2022 — APR 2026</span><h3>B.Tech Information Technology</h3><p class="place">Alpha College of Engineering · Chennai</p><p>Graduated with a CGPA of 8.2/10, developing a strong foundation in software engineering, programming and databases.</p></article>
+          <article class="timeline-entry reveal"><div class="timeline-node active-node"></div><span class="mono timeline-date">MAR 2026 — AUG 2026</span><h3>AI-Powered Java Full Stack Development</h3><p class="place">SLA Institute · Professional training</p><p>Built practical applications with Java, Spring Boot, React, REST APIs and relational databases, with experience in version control and deployment.</p></article>
+          <article class="timeline-entry reveal"><div class="timeline-node"></div><span class="mono timeline-date">INTERNSHIP</span><h3>Full Stack Developer Intern</h3><p class="place">MK Trainings</p><p>Developed responsive frontend modules and backend APIs, integrated student registration functionality, and tested application features.</p></article>
+          <article class="timeline-entry reveal"><div class="timeline-node"></div><span class="mono timeline-date">NOV 2022 — APR 2026</span><h3>B.Tech Information Technology</h3><p class="place">Alpha College of Engineering · Chennai</p><p>Graduated in Information Technology, developing a strong foundation in software engineering, programming and databases.</p></article>
         </div>
         <div class="journey-side">
           <article class="bento credential reveal"><span class="icon-square lime">✓</span><p class="mono muted">CERTIFICATION</p><h3>AI-Powered Java Full Stack Development</h3><p>SLA Institute · 2026</p></article>
@@ -129,7 +157,7 @@
     </section>
 
     <section class="section contact-section shell" id="contact">
-      <div class="contact-card reveal"><div class="contact-glow"></div><div class="contact-content"><div class="availability"><span class="status-dot"></span> Open to work</div><h2>Let's build<br><span class="gradient-text">something great.</span></h2><p>Looking for a Java Developer or Full Stack Developer? I'm open to opportunities where I can learn, contribute and build meaningful software.</p><div class="hero-actions"><a class="button primary" href="mailto:barath1324m@gmail.com">Send me an email ↗</a><button class="button secondary" id="copy-email">Copy email <span>⧉</span></button></div><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></div><div class="contact-info"><div class="contact-detail"><span class="mono muted">EMAIL</span><a href="mailto:barath1324m@gmail.com">barath1324m@gmail.com</a></div><div class="contact-detail"><span class="mono muted">LOCATION</span><strong>Chennai, India</strong></div><div class="contact-detail"><span class="mono muted">FIND ME ONLINE</span><div class="contact-social"><a href="https://github.com/barath1324m" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/barath01" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></div></div>
+      <div class="contact-card reveal" data-glow><div class="contact-glow"></div><div class="contact-content"><div class="availability"><span class="status-dot"></span> Open to work</div><h2>Let's build<br><span class="gradient-text">something great.</span></h2><p>Looking for a Java Developer or Full Stack Developer? I'm open to opportunities where I can learn, contribute and build meaningful software.</p><div class="hero-actions"><a class="button primary" href="mailto:barath1324m@gmail.com">Send me an email ↗</a><button class="button secondary" id="copy-email">Copy email <span>⧉</span></button></div><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></div><div class="contact-info"><div class="contact-detail"><span class="mono muted">EMAIL</span><a href="mailto:barath1324m@gmail.com">barath1324m@gmail.com</a></div><div class="contact-detail"><span class="mono muted">LOCATION</span><strong>Chennai, India</strong></div><div class="contact-detail"><span class="mono muted">FIND ME ONLINE</span><div class="contact-social"><a href="https://github.com/barath1324m" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/barath01" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></div></div>
     </section>
   </main>
   <footer class="shell footer"><a class="wordmark" href="#home"><span class="mark">B<span>.</span></span><span>barath<span class="muted">.dev</span></span></a><span>© <span id="year">2026</span> Barath M</span><a href="#home" class="text-link">Back to top ↑</a></footer>
